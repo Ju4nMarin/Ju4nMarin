@@ -29,7 +29,7 @@ Health platform for chronic disease self-care and population monitoring: patient
 | Module | Stack | What I did |
 |---|---|---|
 | Web portal | Django 5 · JavaScript · Behave · Selenium | 820+ commits. Provider portal (IPS): population dashboard, patient roster, clinical record, HL7 FHIR RDA viewer with filters and CSV export, anonymizer, ETL mapping, roles and users, help center and tours, dark mode. Session renewal, Behave E2E suite and SonarQube in CI |
-| Mobile app, patients | Flutter · BLoC · Health Connect · HealthKit · BLE | 630+ commits. Device pairing over Bluetooth LE, health app sync (Health Connect, HealthKit, Garmin), activity and monitoring screens, glucose and blood pressure readings, Appium tests, CI/CD to Play Console and App Store |
+| Kusi, patient app | Flutter · BLoC · Health Connect · HealthKit · BLE | 630+ commits. Device pairing over Bluetooth LE, health app sync (Health Connect, HealthKit, Garmin), activity and monitoring screens, glucose and blood pressure readings, Appium tests, CI/CD to Play Console and App Store |
 | Mobile app, providers | Flutter · Firebase · Dio | 420+ commits. Login with 2FA, dashboards, profile and settings, guided tour, help and support, theming, Crashlytics, Remote Config and push notifications |
 | Backend | Django REST · Kong · Kubernetes | Two-factor authentication (TOTP, backup codes) with OAuth, account error codes, Swagger docs redesign and E2E seed data |
 
@@ -37,9 +37,19 @@ Health platform for chronic disease self-care and population monitoring: patient
 
 Reusable, domain-agnostic live tracking: Django + PostGIS + TimescaleDB for ingestion, a MapLibre GL web widget and a Flutter SDK for background location. I work on the web map widget (live layer with interpolation, per-tenant configuration, reconnecting live channel).
 
-### BAT AI
+### BAT AI · AI-assisted campaign production
 
-Contributions to the Angular frontend.
+Platform where brand teams produce advertising campaigns: they upload the key visual (PDF and Photoshop files), define the sizes, texts and images, and the platform generates every format of the campaign with AI enhancement. Creators, operators and reviewers work on the same campaign with their own permissions, and the result is downloaded as a ZIP.
+
+| Part | Stack |
+|---|---|
+| Frontend | Angular 22 · standalone components · nginx · Docker |
+| Backend | Node.js · Express · Prisma · MongoDB · AWS Lambda and Step Functions |
+
+What I did:
+
+- Image crop tool for the campaign assets in the Angular frontend.
+- Frontend QA and security audit in two reports. The first is a technical baseline: dependency audit, test suites, linters, Angular and Node support matrix, Docker and nginx build, bundle size. The second is an in-depth security review of permissions, session changes, the campaign workspace and the upload flow, with eight findings, a remediation plan and an acceptance matrix per finding.
 
 ## `> ls ~/projects`
 
