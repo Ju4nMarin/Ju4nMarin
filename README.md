@@ -46,9 +46,15 @@ Platform where brand teams produce advertising campaigns: they upload the key vi
 | Frontend | Angular 22 · standalone components · nginx · Docker |
 | Backend | Node.js · Express · Prisma · MongoDB · AWS Lambda and Step Functions |
 
-What I did:
+What I did on the frontend (230+ commits, from August 2025):
 
-- Image crop tool for the campaign assets in the Angular frontend.
+- Campaign creation flow: state management, size selection, chunked upload of PDF and PSD files with loading states, background slider and preview, image crop tool.
+- Coordinate grid for placing texts and images on each format: overlay on the key visual, live coordinates with click lock, anchors and corner snapping, horizontal alignment modes, 4-decimal precision and an Apply button that fills the position and layout fields.
+- Asset review workflow: Asset Review Workspace, reviewer role managed from the team page, comments limited to reviewers, unread message badge, error list and enlarged view with the PDF.
+- Edit dimensions: change summary before saving that detects every edited field (text, description, reflection, shadow, brightness), AI Enhancement section with its own switch, frame deletion with a danger state.
+- Campaign cards with each user's role and a role filter, group download in several formats with confirmation, tap preview with a magnifier on touch screens.
+- Responsive layout for desktop, tablet and phone, accessibility fixes, a session that survives the browser recreating the tab and a production build with a silent console.
+- Code quality: SonarQube fixes, dependency and security updates.
 - Frontend QA and security audit in two reports. The first is a technical baseline: dependency audit, test suites, linters, Angular and Node support matrix, Docker and nginx build, bundle size. The second is an in-depth security review of permissions, session changes, the campaign workspace and the upload flow, with eight findings, a remediation plan and an acceptance matrix per finding.
 
 ## `> ls ~/projects`
