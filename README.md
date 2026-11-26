@@ -1,94 +1,92 @@
-<div align="center">
+<p align="center">
+  <img src="assets/banner.jpg" alt="Marin_ [ Software Developer ]" width="100%">
+</p>
 
-   <img src="https://github.com/Parply/Parply/blob/master/.github/Hi.gif?raw=true" width="30px">
-  <h3> Hi there, I'm </h3> 
-</div>
-
-<div align="center">
-  <img src="https://i.imgur.com/bXQqNZl.png" alt="Card header"/>
-</div>
-
-
-
-## 🧑‍💻 About Me
-I am a Software Developer with over two years of experience in web application development. My specialization is in **Angular**, **HTML**, **CSS**, and **JavaScript**. Additionally, I have experience in **.NET**, databases, and data analysis. I am passionate about technological innovation and aim to positively impact society through my projects.
-
-## 🚀 Technologies
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-
-## 🛠️ Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)
-![Office](https://img.shields.io/badge/Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Multimedia Design](https://img.shields.io/badge/Multimedia_Design-FF4088?style=for-the-badge&logo=adobe&logoColor=white)
-
-## 🛠️ Skills
-- Frontend development with Angular and TypeScript
-- Programming in Python and .NET
-- Web design and layout with HTML and CSS
-- Database management with SQL and MySQL
-- Version control with Git
-- Multimedia design with Figma and Photoshop
-- Use of productivity tools like Office and Excel
-- Development and prototyping with Arduino
-- **Effective communication skills**
-- **Proactivity and ability to work autonomously**
-- **Ability to work late nights and meet tight deadlines**
-- **Charisma and ability to work in a team**
-- **Knowledge in agile methodologies such as Scrum**
-
-## 🎓 Education
-- **Systems Engineering**, Universidad Cooperativa de Colombia (Feb 2019 - Present)
-
-## 📜 Courses and Certifications
-- **Essential Angular** - LinkedIn (2024)
-- **Advanced Python** - LinkedIn (2024)
-- **Design Thinking** - Instituto Europeo de Posgrado (2023)
-- **Master Python** - LinkedIn (2024)
-
-## 💬 Languages
-- Spanish: Native
-- English: Intermediate
-
-## 🌈 Hobbies
-- **Participating in research events and conferences**
-- **Volunteering in technological and social projects**
-- **Collaborating in development and technology communities**
-- **Organizing and attending meetups and hackathons**
-- **Networking with industry professionals**
-- **Reading science fiction and technology books**
-
-## 📫 Contact Me
-<div>
-
-  <a href="mailto:juanguillermomarinco@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+<p align="center">
+  <a href="https://github.com/Ju4nMarin">
+    <img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=%3E+Software+Developer+%40+AIATIC;%3E+Web+%C2%B7+Mobile+%C2%B7+Desktop;%3E+Angular+%C2%B7+Django+%C2%B7+Flutter+%C2%B7+C%2B%2B;%3E+Building+health+tech+from+Colombia" alt="Software Developer at AIATIC">
   </a>
-  <a href="https://www.linkedin.com/in/juanmarinco">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://discord.com/users/evo_oh">
-    <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
-    </a>
-</div>
+</p>
 
----
+## `> whoami`
 
-✨ **My Goal**: To continue learning and developing skills in Python and Angular, as well as other emerging technologies, applying my knowledge and passion for technological innovation in impactful projects.
+```console
+marin@dev:~$ whoami
+Juan Guillermo Marín Córdoba · Software Developer at AIATIC · Colombia
 
+marin@dev:~$ cat focus.txt
+Health tech platforms: web portals, mobile apps and the APIs behind them.
+Frontend first (Angular, Django templates, Flutter), comfortable across the stack.
+Clean commits, tests in CI and documentation that the next engineer can use.
+```
 
+## `> ls ~/work`
 
+### Whatoko Health · AIATIC
+
+Health platform for chronic disease self-care and population monitoring: patients measure at home with wearables and medical devices, and health providers (IPS) follow them from a web portal. Built on HL7 FHIR, multi-tenant, with OAuth and 2FA.
+
+| Module | Stack | What I did |
+|---|---|---|
+| Web portal | Django 5 · JavaScript · Behave · Selenium | 820+ commits. Provider portal (IPS): population dashboard, patient roster, clinical record, HL7 FHIR RDA viewer with filters and CSV export, anonymizer, ETL mapping, roles and users, help center and tours, dark mode. Session renewal, Behave E2E suite and SonarQube in CI |
+| Mobile app, patients | Flutter · BLoC · Health Connect · HealthKit · BLE | 630+ commits. Device pairing over Bluetooth LE, health app sync (Health Connect, HealthKit, Garmin), activity and monitoring screens, glucose and blood pressure readings, Appium tests, CI/CD to Play Console and App Store |
+| Mobile app, providers | Flutter · Firebase · Dio | 420+ commits. Login with 2FA, dashboards, profile and settings, guided tour, help and support, theming, Crashlytics, Remote Config and push notifications |
+| Backend | Django REST · Kong · Kubernetes | Two-factor authentication (TOTP, backup codes) with OAuth, account error codes, Swagger docs redesign and E2E seed data |
+
+### Atlas · real-time geolocation kit
+
+Reusable, domain-agnostic live tracking: Django + PostGIS + TimescaleDB for ingestion, a MapLibre GL web widget and a Flutter SDK for background location. I work on the web map widget (live layer with interpolation, per-tenant configuration, reconnecting live channel).
+
+### BAT AI
+
+Contributions to the Angular frontend.
+
+## `> ls ~/projects`
+
+| Project | What it is | Stack |
+|---|---|---|
+| [WRAM](https://github.com/Ju4nMarin/WRAM) | System monitor for the Windows taskbar: CPU, RAM, GPU, temperatures and network next to the tray, in a 430 KB executable. Self-updating, six languages, CodeQL and AddressSanitizer in CI. Install with Scoop | C++17 · Win32 · Direct2D · WebView2 |
+| [BiblioFlow](https://github.com/Ju4nMarin/biblioflow) | Library management system with Clean Architecture and microservices | TypeScript |
+| BloomFarm | Garden and flower tycoon, a casual idle game | Godot 4 · GDScript |
+| EasyCorpse · EasyWands · EasyDungeons | Minecraft server plugins: lootable player corpses, RPG wands with levels and skills, dungeons | Java · Paper |
+| [TimeCommand](https://github.com/Ju4nMarin/TimeCommand-Plugin) | Minecraft plugin that runs commands over a period of time | Java |
+| [TraduceMAX](https://github.com/Ju4nMarin/Web-Translator) | Web translator with history and favorites | JavaScript |
+| [Chatbot](https://github.com/Ju4nMarin/Chatbot-Angular-Firebase) | Chatbot with Angular and Firebase | TypeScript · Firebase |
+
+## `> cat stack.txt`
+
+**Frontend**
+
+![Angular](https://img.shields.io/badge/Angular-0B1530?style=for-the-badge&logo=angular&logoColor=DD0031) ![TypeScript](https://img.shields.io/badge/TypeScript-0B1530?style=for-the-badge&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-0B1530?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-0B1530?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-0B1530?style=for-the-badge&logo=css&logoColor=1572B6) ![MapLibre](https://img.shields.io/badge/MapLibre-0B1530?style=for-the-badge&logo=maplibre&logoColor=60A5FA)
+
+**Mobile and desktop**
+
+![Flutter](https://img.shields.io/badge/Flutter-0B1530?style=for-the-badge&logo=flutter&logoColor=02569B) ![Dart](https://img.shields.io/badge/Dart-0B1530?style=for-the-badge&logo=dart&logoColor=0175C2) ![Android](https://img.shields.io/badge/Android-0B1530?style=for-the-badge&logo=android&logoColor=3DDC84) ![iOS](https://img.shields.io/badge/iOS-0B1530?style=for-the-badge&logo=apple&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-0B1530?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+
+**Backend and data**
+
+![Python](https://img.shields.io/badge/Python-0B1530?style=for-the-badge&logo=python&logoColor=3776AB) ![Django](https://img.shields.io/badge/Django-0B1530?style=for-the-badge&logo=django&logoColor=44B78B) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B1530?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-0B1530?style=for-the-badge&logo=mysql&logoColor=4479A1) ![Firebase](https://img.shields.io/badge/Firebase-0B1530?style=for-the-badge&logo=firebase&logoColor=FFCA28) ![Java](https://img.shields.io/badge/Java-0B1530?style=for-the-badge&logo=openjdk&logoColor=white)
+
+**DevOps and quality**
+
+![Docker](https://img.shields.io/badge/Docker-0B1530?style=for-the-badge&logo=docker&logoColor=2496ED) ![Kubernetes](https://img.shields.io/badge/Kubernetes-0B1530?style=for-the-badge&logo=kubernetes&logoColor=326CE5) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-0B1530?style=for-the-badge&logo=gitlab&logoColor=FC6D26) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0B1530?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![SonarQube](https://img.shields.io/badge/SonarQube-0B1530?style=for-the-badge&logo=sonarqubeserver&logoColor=4E9BCD) ![Selenium](https://img.shields.io/badge/Selenium-0B1530?style=for-the-badge&logo=selenium&logoColor=43B02A) ![Appium](https://img.shields.io/badge/Appium-0B1530?style=for-the-badge&logo=appium&logoColor=EE376D) ![Figma](https://img.shields.io/badge/Figma-0B1530?style=for-the-badge&logo=figma&logoColor=F24E1E)
+
+## `> cat education.txt`
+
+```console
+Systems Engineering · Universidad Cooperativa de Colombia
+Courses:   Essential Angular, Advanced Python, Master Python (LinkedIn)
+           Design Thinking (Instituto Europeo de Posgrado)
+Languages: Spanish (native) · English (intermediate)
+```
+
+## `> contact`
+
+<p>
+  <a href="mailto:juanguillermomarinco@gmail.com"><img src="https://img.shields.io/badge/Email-0B1530?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/juanmarinco"><img src="https://img.shields.io/badge/in_LinkedIn-0B1530?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://discord.com/users/evo_oh"><img src="https://img.shields.io/badge/Discord-0B1530?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"></a>
+  <a href="https://www.paypal.com/paypalme/evopl"><img src="https://img.shields.io/badge/Support_my_work-0B1530?style=for-the-badge&logo=paypal&logoColor=00457C" alt="PayPal"></a>
+</p>
+
+<p align="center"><sub><code>marin@dev:~$ _</code></sub></p>
